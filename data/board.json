@@ -1,33 +1,33 @@
 {
-  "captures": 47547,
+  "captures": 47561,
   "cost_floor_bps": 78,
   "episodes": {
-    "claimable_records": 40913,
+    "claimable_records": 40924,
     "distinct_subjects": 108,
-    "episodes": 6837,
+    "episodes": 6848,
     "repetition_factor": 6.0
   },
-  "generated_at": 1798292770,
+  "generated_at": 1798310363,
   "grading": {
-    "after_deduplication": 30628,
+    "after_deduplication": 30679,
     "note": "One situation is graded once. The rest of the log is kept and readable; it is observation, not prediction.",
-    "raw_outcomes": 21875
+    "raw_outcomes": 21905
   },
   "latest": {
     "basis:AAPL": {
-      "candidate_id": "df68b1ff7c32b411",
+      "candidate_id": "a2cbb581c9425ab4",
       "chain": "solana",
       "claim": "abstain",
       "cost_floor": 0.0078,
-      "detected_at": 1798292768,
+      "detected_at": 1798310361,
       "episode_start": true,
-      "gross_basis": 0.004882,
-      "gross_basis_bps": 49,
+      "gross_basis": 0.004751,
+      "gross_basis_bps": 48,
       "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
-      "reason": "0.49% gap under 0.78% cost floor",
+      "reason": "0.48% gap under 0.78% cost floor",
       "reference": {
         "kind": "perp_mid",
-        "price": 344.345,
+        "price": 344.125,
         "source": "hyperliquid:xyz:AAPL"
       },
       "signal": "basis",
@@ -42,36 +42,36 @@
             "value": 2.0
           },
           {
-            "detail": "0.05% spread across 2 pools (limit 0.5%)",
+            "detail": "0.04% spread across 2 pools (limit 0.5%)",
             "name": "pool_dispersion",
             "passed": true,
-            "value": 0.00048
+            "value": 0.000434
           },
           {
-            "detail": "pools 346.03 vs provider 345.14 (0.26% apart)",
+            "detail": "pools 345.76 vs provider 345.00 (0.22% apart)",
             "name": "provider_agreement",
             "passed": true,
-            "value": 0.002567
+            "value": 0.002203
           },
           {
-            "detail": "prior 345.78 sits inside the implied path [346.03, 346.98] +/- 6.92",
+            "detail": "prior 346.03 sits inside the implied path [345.76, 346.28] +/- 6.92",
             "name": "drift_corroboration",
             "passed": true,
             "value": 0.0
           }
         ],
-        "dispersion": 0.00048,
+        "dispersion": 0.000434,
         "failed": [],
         "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
         "ok": true,
         "pool_count": 2,
-        "price": 346.026,
+        "price": 345.76,
         "providers": {
-          "coingecko": 345.14,
-          "pools": 346.026
+          "coingecko": 345.0,
+          "pools": 345.76
         },
-        "total_liquidity": 488426.4,
-        "total_volume_24h": 34312.69
+        "total_liquidity": 488458.44,
+        "total_volume_24h": 30320.02
       },
       "version": 1
     },
@@ -110,80 +110,53 @@
       "version": 1
     },
     "basis:HOOD": {
-      "candidate_id": "d73d4a0dbee34fc8",
+      "candidate_id": "3a6ad0d448101b3d",
       "chain": "solana",
-      "claim": "abstain",
-      "cost_floor": 0.0078,
-      "detected_at": 1798292768,
-      "episode_start": true,
-      "gross_basis": -0.000772,
-      "gross_basis_bps": -8,
+      "claim": null,
+      "detected_at": 1798310361,
+      "episode_start": false,
       "mint": "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg",
-      "reason": "0.08% gap under 0.78% cost floor",
-      "reference": {
-        "kind": "perp_mid",
-        "price": 76.389,
-        "source": "hyperliquid:xyz:HOOD"
-      },
+      "reason": "failed depth",
       "signal": "basis",
-      "status": "clean_no_trade",
+      "status": "rejected",
       "ticker": "HOOD",
       "verification": {
         "checks": [
           {
-            "detail": "1 pools over $50,000",
+            "detail": "0 pools over $50,000",
             "name": "depth",
-            "passed": true,
-            "value": 1.0
-          },
-          {
-            "detail": "0.00% spread across 1 pools (limit 0.5%)",
-            "name": "pool_dispersion",
-            "passed": true,
-            "value": 0.0
-          },
-          {
-            "detail": "pools 76.33 vs provider 76.37 (0.05% apart)",
-            "name": "provider_agreement",
-            "passed": true,
-            "value": 0.000524
-          },
-          {
-            "detail": "prior 76.33 sits inside the implied path [76.33, 76.71] +/- 1.53",
-            "name": "drift_corroboration",
-            "passed": true,
+            "passed": false,
             "value": 0.0
           }
         ],
-        "dispersion": 0.0,
-        "failed": [],
+        "dispersion": null,
+        "failed": [
+          "depth"
+        ],
         "mint": "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg",
-        "ok": true,
-        "pool_count": 1,
-        "price": 76.33,
-        "providers": {
-          "coingecko": 76.37,
-          "pools": 76.33
-        },
-        "total_liquidity": 939717.12,
-        "total_volume_24h": 2994.91
+        "ok": false,
+        "pool_count": 0,
+        "price": null,
+        "providers": {},
+        "total_liquidity": 0,
+        "total_volume_24h": 0
       },
       "version": 1
     },
     "basis:NVDA": {
-      "candidate_id": "0f33047b17dd3426",
+      "candidate_id": "01a17e7174593249",
       "chain": "solana",
       "claim": "abstain",
       "cost_floor": 0.0078,
-      "detected_at": 1798292768,
+      "detected_at": 1798310361,
       "episode_start": true,
-      "gross_basis": 0.001953,
-      "gross_basis_bps": 20,
+      "gross_basis": 0.001454,
+      "gross_basis_bps": 15,
       "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-      "reason": "0.20% gap under 0.78% cost floor",
+      "reason": "0.15% gap under 0.78% cost floor",
       "reference": {
         "kind": "perp_mid",
-        "price": 140.815,
+        "price": 140.975,
         "source": "hyperliquid:xyz:NVDA"
       },
       "signal": "basis",
@@ -198,36 +171,36 @@
             "value": 4.0
           },
           {
-            "detail": "0.18% spread across 4 pools (limit 0.5%)",
+            "detail": "0.22% spread across 4 pools (limit 0.5%)",
             "name": "pool_dispersion",
             "passed": true,
-            "value": 0.001772
+            "value": 0.002188
           },
           {
-            "detail": "pools 141.09 vs provider 140.93 (0.11% apart)",
+            "detail": "pools 141.18 vs provider 140.94 (0.17% apart)",
             "name": "provider_agreement",
             "passed": true,
-            "value": 0.001135
+            "value": 0.001703
           },
           {
-            "detail": "prior 140.33 sits inside the implied path [140.57, 141.09] +/- 2.82",
+            "detail": "prior 141.09 sits inside the implied path [140.21, 141.18] +/- 2.82",
             "name": "drift_corroboration",
             "passed": true,
             "value": 0.0
           }
         ],
-        "dispersion": 0.001772,
+        "dispersion": 0.002188,
         "failed": [],
         "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
         "ok": true,
         "pool_count": 4,
-        "price": 141.09,
+        "price": 141.18,
         "providers": {
-          "coingecko": 140.93,
-          "pools": 141.09
+          "coingecko": 140.94,
+          "pools": 141.18
         },
-        "total_liquidity": 2796398.21,
-        "total_volume_24h": 350673.5
+        "total_liquidity": 2798332.02,
+        "total_volume_24h": 275513.62
       },
       "version": 1
     },
@@ -284,19 +257,19 @@
       "version": 1
     },
     "basis:TSLA": {
-      "candidate_id": "d5694f0ee7980ab2",
+      "candidate_id": "586cba8b929dd796",
       "chain": "solana",
       "claim": "abstain",
       "cost_floor": 0.0078,
-      "detected_at": 1798292768,
+      "detected_at": 1798310361,
       "episode_start": true,
-      "gross_basis": -0.000803,
-      "gross_basis_bps": -8,
+      "gross_basis": -0.000904,
+      "gross_basis_bps": -9,
       "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
-      "reason": "0.08% gap under 0.78% cost floor",
+      "reason": "0.09% gap under 0.78% cost floor",
       "reference": {
         "kind": "perp_mid",
-        "price": 392.425,
+        "price": 392.505,
         "source": "hyperliquid:xyz:TSLA"
       },
       "signal": "basis",
@@ -311,36 +284,36 @@
             "value": 3.0
           },
           {
-            "detail": "0.21% spread across 3 pools (limit 0.5%)",
+            "detail": "0.16% spread across 3 pools (limit 0.5%)",
             "name": "pool_dispersion",
             "passed": true,
-            "value": 0.002142
+            "value": 0.001556
           },
           {
-            "detail": "pools 392.11 vs provider 392.10 (0.00% apart)",
+            "detail": "pools 392.15 vs provider 392.24 (0.02% apart)",
             "name": "provider_agreement",
             "passed": true,
-            "value": 2.6e-05
+            "value": 0.000229
           },
           {
-            "detail": "prior 391.53 sits inside the implied path [391.91, 392.11] +/- 7.84",
+            "detail": "prior 392.11 sits inside the implied path [391.25, 392.15] +/- 7.84",
             "name": "drift_corroboration",
             "passed": true,
             "value": 0.0
           }
         ],
-        "dispersion": 0.002142,
+        "dispersion": 0.001556,
         "failed": [],
         "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
         "ok": true,
         "pool_count": 3,
-        "price": 392.11,
+        "price": 392.15,
         "providers": {
-          "coingecko": 392.1,
-          "pools": 392.11
+          "coingecko": 392.24,
+          "pools": 392.15
         },
-        "total_liquidity": 2398554.07,
-        "total_volume_24h": 54868.82
+        "total_liquidity": 2402660.86,
+        "total_volume_24h": 80882.84
       },
       "version": 1
     },
@@ -713,9 +686,9 @@
       "version": 1
     },
     "meta:market_summary": {
-      "candidate_id": "873d2bd1a147364b",
+      "candidate_id": "011a7772e192101c",
       "claim": null,
-      "detected_at": 1798292770,
+      "detected_at": 1798310363,
       "episode_start": false,
       "leaderboard": [
         {
@@ -723,7 +696,7 @@
             "Solana"
           ],
           "fees_24h": 908715,
-          "share_pct": 61.97,
+          "share_pct": 59.96,
           "venue": "pump.fun"
         },
         {
@@ -732,8 +705,8 @@
             "X Layer",
             "Monad"
           ],
-          "fees_24h": 431189,
-          "share_pct": 29.4,
+          "fees_24h": 480374,
+          "share_pct": 31.7,
           "venue": "Flap sh"
         },
         {
@@ -741,15 +714,15 @@
             "Solana"
           ],
           "fees_24h": 74701,
-          "share_pct": 5.09,
+          "share_pct": 4.93,
           "venue": "LaunchLab"
         },
         {
           "chains": [
             "Robinhood Chain"
           ],
-          "fees_24h": 26518,
-          "share_pct": 1.81,
+          "fees_24h": 26418,
+          "share_pct": 1.74,
           "venue": "Pons V2"
         },
         {
@@ -757,14 +730,14 @@
             "Solana"
           ],
           "fees_24h": 25365,
-          "share_pct": 1.73,
+          "share_pct": 1.67,
           "venue": "StonkFun"
         }
       ],
-      "market_change_pct": -15.43,
-      "market_fees_24h": 1466488,
+      "market_change_pct": -12.6,
+      "market_fees_24h": 1515573,
       "market_fees_prev_24h": 1734014,
-      "reason": "5 venues, $1.47M in launchpad fees today, led by pump.fun",
+      "reason": "5 venues, $1.52M in launchpad fees today, led by pump.fun",
       "signal": "meta",
       "status": "market_summary",
       "tracked_venues": 5,
@@ -882,22 +855,22 @@
       "version": 1
     },
     "perps:ADA": {
-      "annualised_funding": -0.6676,
-      "candidate_id": "5bcada93a15069ca",
+      "annualised_funding": -0.52,
+      "candidate_id": "47787360fd9fbd46",
       "claim": "act",
       "coin": "ADA",
-      "day_change": -0.02854,
-      "day_volume_usd": 3538057,
-      "detected_at": 1798292770,
-      "entry_mark": 0.12696,
+      "day_change": -0.00798,
+      "day_volume_usd": 3568413,
+      "detected_at": 1798310363,
+      "entry_mark": 0.1281,
       "episode_start": true,
       "expected_direction": "up",
-      "funding": -7.6209e-05,
-      "funding_vs_clamp": -6.097,
+      "funding": -5.93659e-05,
+      "funding_vs_clamp": -4.749,
       "kind": "crowded_short",
-      "open_interest_usd": 17592362,
-      "premium": -0.0012191285,
-      "reason": "crowded_short: funding -66.8%/yr, -6.10x the clamp",
+      "open_interest_usd": 17649610,
+      "premium": -0.0010292398,
+      "reason": "crowded_short: funding -52.0%/yr, -4.75x the clamp",
       "signal": "perps",
       "status": "fired",
       "version": 1
@@ -1845,22 +1818,22 @@
       "version": 1
     },
     "perps:MON": {
-      "annualised_funding": -0.0144,
-      "candidate_id": "39bc89c0f4d01d7f",
+      "annualised_funding": -0.1244,
+      "candidate_id": "72e9c758eaaf55fa",
       "claim": "act",
       "coin": "MON",
-      "day_change": 0.01144,
-      "day_volume_usd": 3860880,
-      "detected_at": 1798267367,
-      "entry_mark": 0.008845,
+      "day_change": 0.04591,
+      "day_volume_usd": 2689215,
+      "detected_at": 1798310363,
+      "entry_mark": 0.008885,
       "episode_start": true,
       "expected_direction": "up",
-      "funding": -1.6478e-06,
-      "funding_vs_clamp": -0.132,
+      "funding": -1.41989e-05,
+      "funding_vs_clamp": -1.136,
       "kind": "crowded_short",
-      "open_interest_usd": 21480991,
-      "premium": -0.0004518242,
-      "reason": "crowded_short: funding -1.4%/yr, -0.13x the clamp",
+      "open_interest_usd": 21682643,
+      "premium": -0.0004496908,
+      "reason": "crowded_short: funding -12.4%/yr, -1.14x the clamp",
       "signal": "perps",
       "status": "fired",
       "version": 1
@@ -1968,22 +1941,22 @@
       "version": 1
     },
     "perps:ONDO": {
-      "annualised_funding": -1.0159,
-      "candidate_id": "f1df0d32b0f65999",
+      "annualised_funding": -0.3725,
+      "candidate_id": "57c979c2240b719b",
       "claim": "act",
       "coin": "ONDO",
-      "day_change": -0.02473,
-      "day_volume_usd": 2717396,
-      "detected_at": 1798292770,
-      "entry_mark": 0.15575,
+      "day_change": -0.00982,
+      "day_volume_usd": 2270484,
+      "detected_at": 1798310363,
+      "entry_mark": 0.15535,
       "episode_start": true,
       "expected_direction": "up",
-      "funding": -0.0001159657,
-      "funding_vs_clamp": -9.277,
+      "funding": -4.2527e-05,
+      "funding_vs_clamp": -3.402,
       "kind": "crowded_short",
-      "open_interest_usd": 10477650,
-      "premium": -0.0014098045,
-      "reason": "crowded_short: funding -101.6%/yr, -9.28x the clamp",
+      "open_interest_usd": 10504736,
+      "premium": -0.001407455,
+      "reason": "crowded_short: funding -37.3%/yr, -3.40x the clamp",
       "signal": "perps",
       "status": "fired",
       "version": 1
@@ -2264,22 +2237,22 @@
       "version": 1
     },
     "perps:SOL": {
-      "annualised_funding": -0.181,
-      "candidate_id": "ab8fa9229c4c5468",
+      "annualised_funding": -0.0022,
+      "candidate_id": "f65d01e3acb8da09",
       "claim": "act",
       "coin": "SOL",
-      "day_change": -0.03028,
-      "day_volume_usd": 146102248,
-      "detected_at": 1798267367,
-      "entry_mark": 59.865,
+      "day_change": -0.01077,
+      "day_volume_usd": 117442963,
+      "detected_at": 1798310363,
+      "entry_mark": 60.421,
       "episode_start": true,
       "expected_direction": "up",
-      "funding": -2.06644e-05,
-      "funding_vs_clamp": -1.653,
+      "funding": -2.46e-07,
+      "funding_vs_clamp": -0.02,
       "kind": "crowded_short",
-      "open_interest_usd": 289237442,
-      "premium": -0.0006677239,
-      "reason": "crowded_short: funding -18.1%/yr, -1.65x the clamp",
+      "open_interest_usd": 296869564,
+      "premium": -0.0005276748,
+      "reason": "crowded_short: funding -0.2%/yr, -0.02x the clamp",
       "signal": "perps",
       "status": "fired",
       "version": 1
@@ -2340,22 +2313,22 @@
       "version": 1
     },
     "perps:SUI": {
-      "annualised_funding": -0.0129,
-      "candidate_id": "6b87aeb50e364a15",
+      "annualised_funding": -0.0851,
+      "candidate_id": "c5f8293b3b46f664",
       "claim": "act",
       "coin": "SUI",
-      "day_change": -0.01864,
-      "day_volume_usd": 3197022,
-      "detected_at": 1798267367,
-      "entry_mark": 0.57702,
+      "day_change": -0.0131,
+      "day_volume_usd": 1591065,
+      "detected_at": 1798310363,
+      "entry_mark": 0.57385,
       "episode_start": true,
       "expected_direction": "up",
-      "funding": -1.4721e-06,
-      "funding_vs_clamp": -0.118,
+      "funding": -9.7136e-06,
+      "funding_vs_clamp": -0.777,
       "kind": "crowded_short",
-      "open_interest_usd": 12897296,
-      "premium": -0.0004849661,
-      "reason": "crowded_short: funding -1.3%/yr, -0.12x the clamp",
+      "open_interest_usd": 12817611,
+      "premium": -0.0005920972,
+      "reason": "crowded_short: funding -8.5%/yr, -0.78x the clamp",
       "signal": "perps",
       "status": "fired",
       "version": 1
@@ -2618,22 +2591,22 @@
       "version": 1
     },
     "perps:WLD": {
-      "annualised_funding": -0.1339,
-      "candidate_id": "27572858239301e1",
+      "annualised_funding": -0.1597,
+      "candidate_id": "12877edd3cfdde33",
       "claim": "act",
       "coin": "WLD",
-      "day_change": -0.00142,
-      "day_volume_usd": 5806612,
-      "detected_at": 1798267367,
-      "entry_mark": 0.26041,
+      "day_change": 0.00368,
+      "day_volume_usd": 4531560,
+      "detected_at": 1798310363,
+      "entry_mark": 0.25669,
       "episode_start": true,
       "expected_direction": "up",
-      "funding": -1.52805e-05,
-      "funding_vs_clamp": -1.222,
+      "funding": -1.82252e-05,
+      "funding_vs_clamp": -1.458,
       "kind": "crowded_short",
-      "open_interest_usd": 27374345,
-      "premium": -0.0004989062,
-      "reason": "crowded_short: funding -13.4%/yr, -1.22x the clamp",
+      "open_interest_usd": 27639676,
+      "premium": -0.0007005254,
+      "reason": "crowded_short: funding -16.0%/yr, -1.46x the clamp",
       "signal": "perps",
       "status": "fired",
       "version": 1
@@ -2681,22 +2654,22 @@
       "version": 1
     },
     "perps:XMR": {
-      "annualised_funding": -0.2539,
-      "candidate_id": "f45d6a41ef6ddafb",
+      "annualised_funding": -0.2762,
+      "candidate_id": "7abce1e33289d36f",
       "claim": "act",
       "coin": "XMR",
-      "day_change": 0.0305,
-      "day_volume_usd": 33585316,
-      "detected_at": 1798292770,
-      "entry_mark": 398.33,
+      "day_change": -0.00501,
+      "day_volume_usd": 30282834,
+      "detected_at": 1798310363,
+      "entry_mark": 395.26,
       "episode_start": true,
       "expected_direction": "up",
-      "funding": -2.89863e-05,
-      "funding_vs_clamp": -2.319,
+      "funding": -3.15348e-05,
+      "funding_vs_clamp": -2.523,
       "kind": "crowded_short",
-      "open_interest_usd": 49778262,
-      "premium": -0.0002333576,
-      "reason": "crowded_short: funding -25.4%/yr, -2.32x the clamp",
+      "open_interest_usd": 49214717,
+      "premium": -0.000295843,
+      "reason": "crowded_short: funding -27.6%/yr, -2.52x the clamp",
       "signal": "perps",
       "status": "fired",
       "version": 1
@@ -2854,44 +2827,44 @@
       "version": 1
     },
     "perps:kPEPE": {
-      "annualised_funding": -0.4469,
-      "candidate_id": "3672d182a3928ea6",
+      "annualised_funding": -0.4663,
+      "candidate_id": "fd43066dc139b203",
       "claim": "act",
       "coin": "kPEPE",
-      "day_change": -0.01298,
-      "day_volume_usd": 4914045,
-      "detected_at": 1798292770,
-      "entry_mark": 0.003877,
+      "day_change": -0.00409,
+      "day_volume_usd": 4240877,
+      "detected_at": 1798310363,
+      "entry_mark": 0.003892,
       "episode_start": true,
       "expected_direction": "up",
-      "funding": -5.10135e-05,
-      "funding_vs_clamp": -4.081,
+      "funding": -5.32288e-05,
+      "funding_vs_clamp": -4.258,
       "kind": "crowded_short",
-      "open_interest_usd": 15711856,
-      "premium": -0.0005154639,
-      "reason": "crowded_short: funding -44.7%/yr, -4.08x the clamp",
+      "open_interest_usd": 15833985,
+      "premium": -0.001026694,
+      "reason": "crowded_short: funding -46.6%/yr, -4.26x the clamp",
       "signal": "perps",
       "status": "fired",
       "version": 1
     },
     "perps:market_summary": {
-      "at_clamp": 25,
-      "candidate_id": "45b8950559967631",
+      "at_clamp": 21,
+      "candidate_id": "129492c3f9e3381f",
       "claim": null,
-      "detected_at": 1798292770,
+      "detected_at": 1798310363,
       "episode_start": false,
-      "liquid_markets": 36,
-      "negative_funding": 6,
-      "reason": "36 liquid markets, 25 pinned at the funding clamp",
+      "liquid_markets": 33,
+      "negative_funding": 8,
+      "reason": "33 liquid markets, 21 pinned at the funding clamp",
       "signal": "perps",
       "status": "market_summary",
-      "total_day_volume_usd": 3525784677,
-      "total_open_interest_usd": 6209387325,
+      "total_day_volume_usd": 3080211553,
+      "total_open_interest_usd": 6267882897,
       "version": 1
     }
   },
   "rejections_by_check": {
-    "depth": 102,
+    "depth": 103,
     "drift_corroboration": 145,
     "pool_dispersion": 695,
     "provider_agreement": 1358
@@ -2901,29 +2874,29 @@
       "claims": {
         "abstain": {
           "4": {
-            "episodes_graded": 806,
-            "hit_rate": 0.9603,
-            "mean_measure": -27.331,
+            "episodes_graded": 809,
+            "hit_rate": 0.9604,
+            "mean_measure": -27.326,
             "no_value": 0,
-            "right": 774,
+            "right": 777,
             "subjects": 4,
             "wrong": 32
           },
           "24": {
-            "episodes_graded": 750,
-            "hit_rate": 0.96,
-            "mean_measure": -27.711,
+            "episodes_graded": 753,
+            "hit_rate": 0.9602,
+            "mean_measure": -27.705,
             "no_value": 0,
-            "right": 720,
+            "right": 723,
             "subjects": 4,
             "wrong": 30
           },
           "72": {
-            "episodes_graded": 722,
-            "hit_rate": 0.9418,
-            "mean_measure": -26.191,
+            "episodes_graded": 725,
+            "hit_rate": 0.9421,
+            "mean_measure": -26.177,
             "no_value": 0,
-            "right": 680,
+            "right": 683,
             "subjects": 4,
             "wrong": 42
           }
@@ -2960,29 +2933,29 @@
       "claims": {
         "act": {
           "4": {
-            "episodes_graded": 5011,
-            "hit_rate": 0.5077,
-            "mean_measure": 2.122,
+            "episodes_graded": 5017,
+            "hit_rate": 0.5079,
+            "mean_measure": 2.147,
             "no_value": 0,
-            "right": 2544,
+            "right": 2548,
             "subjects": 86,
-            "wrong": 2467
+            "wrong": 2469
           },
           "24": {
-            "episodes_graded": 4767,
+            "episodes_graded": 4773,
             "hit_rate": 0.5408,
-            "mean_measure": 27.915,
+            "mean_measure": 28.076,
             "no_value": 0,
-            "right": 2578,
+            "right": 2581,
             "subjects": 86,
-            "wrong": 2189
+            "wrong": 2192
           },
           "72": {
-            "episodes_graded": 4603,
-            "hit_rate": 0.514,
-            "mean_measure": 51.346,
+            "episodes_graded": 4612,
+            "hit_rate": 0.515,
+            "mean_measure": 52.22,
             "no_value": 0,
-            "right": 2366,
+            "right": 2375,
             "subjects": 81,
             "wrong": 2237
           }
@@ -2994,31 +2967,31 @@
       "claims": {
         "act": {
           "4": {
-            "episodes_graded": 4778,
-            "hit_rate": 0.4891,
-            "mean_measure": -2.79,
+            "episodes_graded": 4784,
+            "hit_rate": 0.4889,
+            "mean_measure": -2.815,
             "no_value": 0,
-            "right": 2337,
+            "right": 2339,
             "subjects": 86,
-            "wrong": 2441
+            "wrong": 2445
           },
           "24": {
-            "episodes_graded": 4541,
+            "episodes_graded": 4547,
             "hit_rate": 0.4596,
-            "mean_measure": -28.476,
+            "mean_measure": -28.645,
             "no_value": 0,
-            "right": 2087,
+            "right": 2090,
             "subjects": 86,
-            "wrong": 2454
+            "wrong": 2457
           },
           "72": {
-            "episodes_graded": 4370,
-            "hit_rate": 0.4918,
-            "mean_measure": -27.605,
+            "episodes_graded": 4379,
+            "hit_rate": 0.4908,
+            "mean_measure": -28.575,
             "no_value": 0,
             "right": 2149,
             "subjects": 81,
-            "wrong": 2221
+            "wrong": 2230
           }
         }
       },
@@ -3026,11 +2999,11 @@
     }
   },
   "status_counts": {
-    "clean_no_trade": 8059,
-    "fired": 32841,
-    "market_summary": 4740,
+    "clean_no_trade": 8062,
+    "fired": 32849,
+    "market_summary": 4742,
     "no_reference": 2,
     "not_fillable": 13,
-    "rejected": 1892
+    "rejected": 1893
   }
 }
